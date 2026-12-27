@@ -1,0 +1,19 @@
+# Datasets and trained models
+data/
+models/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE settings
+.idea/
+.vscode/
+
+# Environment variables and secrets
+.env
